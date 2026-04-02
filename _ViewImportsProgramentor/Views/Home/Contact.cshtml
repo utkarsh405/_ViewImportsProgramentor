@@ -1,0 +1,16 @@
+﻿@model List<Student>
+
+@{
+    ViewData["Title"] = "Contact";
+}
+
+<h1>Contact</h1>
+
+@{
+    foreach (var item in Model)
+    {
+        <p>@item.Id - @item.Name - @item.Age</p>
+    }
+}
+
+
